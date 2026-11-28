@@ -1,5 +1,5 @@
 {
-  "capital": 879.6742507044055,
+  "capital": 880.8056533379839,
   "open_trades": [
     {
       "coin": "FARTCOIN",
@@ -60,16 +60,6 @@
       "tp_price": 543.319,
       "grootte_usd": 60.57626335560075,
       "geopend_op": "2026-11-26T03:00:54.968686+00:00"
-    },
-    {
-      "coin": "WLFI",
-      "richting": "SHORT",
-      "bron_wallet": "trader_25",
-      "instapprijs": 0.016846,
-      "stop_price": 0.0193729,
-      "tp_price": 0.0117922,
-      "grootte_usd": 58.64495004696037,
-      "geopend_op": "2026-11-28T18:53:08.444475+00:00"
     },
     {
       "coin": "XMR",
