@@ -80,6 +80,16 @@
       "tp_price": 0.012060999999999999,
       "grootte_usd": 58.720376889198924,
       "geopend_op": "2026-11-28T22:15:27.558033+00:00"
+    },
+    {
+      "coin": "WIF",
+      "richting": "LONG",
+      "bron_wallet": "trader_25",
+      "instapprijs": 0.14092,
+      "stop_price": 0.11978199999999999,
+      "tp_price": 0.183196,
+      "grootte_usd": 58.720376889198924,
+      "geopend_op": "2026-11-28T22:30:37.859109+00:00"
     }
   ]
 }
