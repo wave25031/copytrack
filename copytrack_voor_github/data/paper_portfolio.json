@@ -1,5 +1,5 @@
 {
-  "capital": 885.9582822659374,
+  "capital": 889.1185996239961,
   "open_trades": [
     {
       "coin": "FARTCOIN",
@@ -62,16 +62,6 @@
       "geopend_op": "2026-11-26T03:00:54.968686+00:00"
     },
     {
-      "coin": "XMR",
-      "richting": "LONG",
-      "bron_wallet": "trader_25",
-      "instapprijs": 401.535,
-      "stop_price": 341.30475,
-      "tp_price": 521.9955000000001,
-      "grootte_usd": 59.058303826712994,
-      "geopend_op": "2026-11-29T07:30:39.360509+00:00"
-    },
-    {
       "coin": "UNI",
       "richting": "LONG",
       "bron_wallet": "trader_25",
@@ -83,13 +73,13 @@
     },
     {
       "coin": "HYPE",
-      "richting": "SHORT",
+      "richting": "LONG",
       "bron_wallet": "trader_25",
-      "instapprijs": 62.0385,
-      "stop_price": 71.344275,
-      "tp_price": 43.42695,
-      "grootte_usd": 59.063885484395826,
-      "geopend_op": "2026-11-29T09:15:28.260130+00:00"
+      "instapprijs": 61.747,
+      "stop_price": 52.48495,
+      "tp_price": 80.2711,
+      "grootte_usd": 59.27457330826641,
+      "geopend_op": "2026-11-29T09:30:37.628412+00:00"
     }
   ]
 }
