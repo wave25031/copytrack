@@ -70,6 +70,16 @@
       "tp_price": 521.9955000000001,
       "grootte_usd": 59.058303826712994,
       "geopend_op": "2026-11-29T07:30:39.360509+00:00"
+    },
+    {
+      "coin": "UNI",
+      "richting": "LONG",
+      "bron_wallet": "trader_25",
+      "instapprijs": 4.6149,
+      "stop_price": 3.9226649999999994,
+      "tp_price": 5.99937,
+      "grootte_usd": 59.063885484395826,
+      "geopend_op": "2026-11-29T08:30:37.267927+00:00"
     }
   ]
 }
