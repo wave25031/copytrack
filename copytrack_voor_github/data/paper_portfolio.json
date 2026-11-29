@@ -70,6 +70,16 @@
       "tp_price": 44.1924,
       "grootte_usd": 59.058303826712994,
       "geopend_op": "2026-11-29T05:45:26.963352+00:00"
+    },
+    {
+      "coin": "XMR",
+      "richting": "LONG",
+      "bron_wallet": "trader_25",
+      "instapprijs": 401.535,
+      "stop_price": 341.30475,
+      "tp_price": 521.9955000000001,
+      "grootte_usd": 59.058303826712994,
+      "geopend_op": "2026-11-29T07:30:39.360509+00:00"
     }
   ]
 }
