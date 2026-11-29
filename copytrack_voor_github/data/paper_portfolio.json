@@ -1,5 +1,5 @@
 {
-  "capital": 890.513564608113,
+  "capital": 890.310899734072,
   "open_trades": [
     {
       "coin": "FARTCOIN",
@@ -70,16 +70,6 @@
       "tp_price": 0.0108675,
       "grootte_usd": 59.3675709738742,
       "geopend_op": "2026-11-29T20:15:28.570003+00:00"
-    },
-    {
-      "coin": "HYPE",
-      "richting": "LONG",
-      "bron_wallet": "trader_25",
-      "instapprijs": 65.0315,
-      "stop_price": 55.276774999999994,
-      "tp_price": 84.54095,
-      "grootte_usd": 59.3675709738742,
-      "geopend_op": "2026-11-29T20:30:38.050490+00:00"
     }
   ]
 }
