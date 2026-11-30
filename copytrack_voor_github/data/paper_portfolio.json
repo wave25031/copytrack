@@ -1,5 +1,5 @@
 {
-  "capital": 884.5221351774777,
+  "capital": 885.7966852822343,
   "open_trades": [
     {
       "coin": "FARTCOIN",
@@ -32,16 +32,6 @@
       "geopend_op": "2026-11-22T22:00:46.468533+00:00"
     },
     {
-      "coin": "XMR",
-      "richting": "LONG",
-      "bron_wallet": "trader_25",
-      "instapprijs": 373.975,
-      "stop_price": 317.87875,
-      "tp_price": 486.1675,
-      "grootte_usd": 59.211164649238846,
-      "geopend_op": "2026-11-30T14:01:01.437543+00:00"
-    },
-    {
       "coin": "BTC",
       "richting": "LONG",
       "bron_wallet": "trader_25",
@@ -50,6 +40,16 @@
       "tp_price": 76067.55,
       "grootte_usd": 58.96814234516518,
       "geopend_op": "2026-11-30T15:30:45.067415+00:00"
+    },
+    {
+      "coin": "VVV",
+      "richting": "LONG",
+      "bron_wallet": "trader_25",
+      "instapprijs": 23.5655,
+      "stop_price": 20.030675,
+      "tp_price": 30.63515,
+      "grootte_usd": 59.05311235214895,
+      "geopend_op": "2026-11-30T15:45:31.145430+00:00"
     }
   ]
 }
