@@ -1,5 +1,5 @@
 {
-  "capital": 891.3893312459855,
+  "capital": 889.1631385926897,
   "open_trades": [
     {
       "coin": "FARTCOIN",
@@ -32,16 +32,6 @@
       "geopend_op": "2026-11-22T22:00:46.468533+00:00"
     },
     {
-      "coin": "XMR",
-      "richting": "LONG",
-      "bron_wallet": "trader_25",
-      "instapprijs": 402.025,
-      "stop_price": 341.72125,
-      "tp_price": 522.6324999999999,
-      "grootte_usd": 59.17256869033054,
-      "geopend_op": "2026-11-30T08:30:37.564201+00:00"
-    },
-    {
       "coin": "BTC",
       "richting": "SHORT",
       "bron_wallet": "trader_25",
@@ -50,6 +40,16 @@
       "tp_price": 41639.149999999994,
       "grootte_usd": 59.425955416399034,
       "geopend_op": "2026-11-30T10:15:26.762653+00:00"
+    },
+    {
+      "coin": "ZEC",
+      "richting": "SHORT",
+      "bron_wallet": "trader_25",
+      "instapprijs": 767.255,
+      "stop_price": 882.3432499999999,
+      "tp_price": 537.0785,
+      "grootte_usd": 59.27754257284598,
+      "geopend_op": "2026-11-30T10:45:29.559322+00:00"
     }
   ]
 }
