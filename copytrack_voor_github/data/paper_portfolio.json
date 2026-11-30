@@ -1,5 +1,5 @@
 {
-  "capital": 886.4224781413546,
+  "capital": 884.8986752669917,
   "open_trades": [
     {
       "coin": "FARTCOIN",
@@ -50,16 +50,6 @@
       "tp_price": 486.1675,
       "grootte_usd": 59.211164649238846,
       "geopend_op": "2026-11-30T14:01:01.437543+00:00"
-    },
-    {
-      "coin": "ZEC",
-      "richting": "SHORT",
-      "bron_wallet": "trader_25",
-      "instapprijs": 746.925,
-      "stop_price": 858.9637499999999,
-      "tp_price": 522.8475,
-      "grootte_usd": 59.09483187609031,
-      "geopend_op": "2026-11-30T14:15:31.476355+00:00"
     }
   ]
 }
