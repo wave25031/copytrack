@@ -40,6 +40,16 @@
       "tp_price": 486.1675,
       "grootte_usd": 59.211164649238846,
       "geopend_op": "2026-11-30T14:01:01.437543+00:00"
+    },
+    {
+      "coin": "WLFI",
+      "richting": "SHORT",
+      "bron_wallet": "trader_25",
+      "instapprijs": 0.012399,
+      "stop_price": 0.01425885,
+      "tp_price": 0.0086793,
+      "grootte_usd": 59.00208714353256,
+      "geopend_op": "2026-11-30T15:00:54.672345+00:00"
     }
   ]
 }
