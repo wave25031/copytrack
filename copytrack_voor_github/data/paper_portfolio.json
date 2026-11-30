@@ -1,5 +1,5 @@
 {
-  "capital": 885.7966852822343,
+  "capital": 885.405762724812,
   "open_trades": [
     {
       "coin": "FARTCOIN",
@@ -42,14 +42,14 @@
       "geopend_op": "2026-11-30T15:30:45.067415+00:00"
     },
     {
-      "coin": "VVV",
+      "coin": "HYPE",
       "richting": "LONG",
       "bron_wallet": "trader_25",
-      "instapprijs": 23.5655,
-      "stop_price": 20.030675,
-      "tp_price": 30.63515,
-      "grootte_usd": 59.05311235214895,
-      "geopend_op": "2026-11-30T15:45:31.145430+00:00"
+      "instapprijs": 64.9035,
+      "stop_price": 55.16797499999999,
+      "tp_price": 84.37455,
+      "grootte_usd": 59.0270508483208,
+      "geopend_op": "2026-11-30T16:15:28.601849+00:00"
     }
   ]
 }
