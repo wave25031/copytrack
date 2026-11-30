@@ -1,5 +1,5 @@
 {
-  "capital": 887.5885303549582,
+  "capital": 887.3669805356068,
   "open_trades": [
     {
       "coin": "FARTCOIN",
@@ -10,16 +10,6 @@
       "tp_price": 0.06580699999999999,
       "grootte_usd": 61.68556259623484,
       "geopend_op": "2026-11-17T05:30:38.387315+00:00"
-    },
-    {
-      "coin": "BTC",
-      "richting": "SHORT",
-      "bron_wallet": "trader_08",
-      "instapprijs": 59299.5,
-      "stop_price": 68194.42499999999,
-      "tp_price": 41509.649999999994,
-      "grootte_usd": 62.56092148870754,
-      "geopend_op": "2026-11-21T13:15:28.871143+00:00"
     },
     {
       "coin": "AAVE",
