@@ -50,6 +50,16 @@
       "tp_price": 1000.4735000000001,
       "grootte_usd": 59.238500585297,
       "geopend_op": "2026-11-30T13:30:43.258646+00:00"
+    },
+    {
+      "coin": "HYPE",
+      "richting": "LONG",
+      "bron_wallet": "trader_25",
+      "instapprijs": 64.6505,
+      "stop_price": 54.95292499999999,
+      "tp_price": 84.04565,
+      "grootte_usd": 59.238500585297,
+      "geopend_op": "2026-11-30T13:45:29.804035+00:00"
     }
   ]
 }
