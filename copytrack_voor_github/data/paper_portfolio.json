@@ -1,5 +1,5 @@
 {
-  "capital": 887.5183114920676,
+  "capital": 887.5397858121811,
   "open_trades": [
     {
       "coin": "FARTCOIN",
@@ -52,14 +52,14 @@
       "geopend_op": "2026-11-30T23:15:27.819085+00:00"
     },
     {
-      "coin": "HYPE",
+      "coin": "WLFI",
       "richting": "SHORT",
       "bron_wallet": "trader_25",
-      "instapprijs": 67.5045,
-      "stop_price": 77.63017499999998,
-      "tp_price": 47.25314999999999,
-      "grootte_usd": 59.167887432804505,
-      "geopend_op": "2026-11-30T23:15:27.819085+00:00"
+      "instapprijs": 0.012566,
+      "stop_price": 0.0144509,
+      "tp_price": 0.0087962,
+      "grootte_usd": 59.169319054145404,
+      "geopend_op": "2026-12-01T00:45:25.533111+00:00"
     }
   ]
 }
