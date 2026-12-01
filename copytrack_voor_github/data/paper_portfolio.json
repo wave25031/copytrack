@@ -1,5 +1,5 @@
 {
-  "capital": 887.3622340422802,
+  "capital": 897.8636706852491,
   "open_trades": [
     {
       "coin": "FARTCOIN",
@@ -20,36 +20,6 @@
       "tp_price": 70.5355,
       "grootte_usd": 62.664518299808535,
       "geopend_op": "2026-11-21T15:45:30.533628+00:00"
-    },
-    {
-      "coin": "LIT",
-      "richting": "LONG",
-      "bron_wallet": "trader_22",
-      "instapprijs": 2.36505,
-      "stop_price": 2.0102925,
-      "tp_price": 3.074565,
-      "grootte_usd": 62.59774905937596,
-      "geopend_op": "2026-11-22T22:00:46.468533+00:00"
-    },
-    {
-      "coin": "ZEC",
-      "richting": "LONG",
-      "bron_wallet": "trader_25",
-      "instapprijs": 776.085,
-      "stop_price": 659.67225,
-      "tp_price": 1008.9105000000001,
-      "grootte_usd": 59.07742001440625,
-      "geopend_op": "2026-11-30T21:30:39.305546+00:00"
-    },
-    {
-      "coin": "WLFI",
-      "richting": "SHORT",
-      "bron_wallet": "trader_25",
-      "instapprijs": 0.012566,
-      "stop_price": 0.0144509,
-      "tp_price": 0.0087962,
-      "grootte_usd": 59.169319054145404,
-      "geopend_op": "2026-12-01T00:45:25.533111+00:00"
     }
   ]
 }
