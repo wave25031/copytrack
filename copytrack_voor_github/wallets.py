@@ -51,9 +51,11 @@ WALLETS = [
     {"address": "0x8607a7d180de23645db594d90621d837749408d5", "label": "wanyekest"},
     {"address": "0x7839e2f2c375dd2935193f2736167514efff9916", "label": "trader_20"},
     {"address": "0x9cd0a696c7cbb9d44de99268194cb08e5684e5fe", "label": "trader_21"},
-    {"address": "0x4e23288cee4960f9f962195c22948e4bc7ae20c3", "label": "trader_22"},
+    # trader_22 (0x4e23288cee4960f9f962195c22948e4bc7ae20c3) verwijderd op 1 dec 2026:
+    # 10 gekopieerde trades, 3 winst, samen -$34,69.
     {"address": "0x350e33a777d510616fbdb483d1de3b50d1edfcfb", "label": "trader_23"},
     {"address": "0x519c721de735f7c9e6146d167852e60d60496a47", "label": "trader_24"},
-    {"address": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3", "label": "trader_25"},
+    # trader_25 (0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3) verwijderd op 1 dec 2026:
+    # scalper, 731 gekopieerde trades sinds 28 okt, 311 winst, samen -$93,36.
     {"address": "0x49e96e255ba418d08e66c35b588e2f2f3766e1d0", "label": "season_3_or_the_rope"},
 ]

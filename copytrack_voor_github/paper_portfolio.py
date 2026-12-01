@@ -141,7 +141,7 @@ def _close(portfolio: dict, trade: dict, exit_price: float, reden: str, now_iso:
 
 
 def close_when_trader_exits(portfolio: dict, positions_per_label: dict, current_prices: dict,
-                            now_iso: str, log=PAPER_TRADES_LOG_CSV) -> list:
+                            now_iso: str, log=PAPER_TRADES_LOG_CSV, actieve_labels=None) -> list:
     """
     Sluit paper-trades waarvan de bron-trader de positie niet meer heeft (gesloten)
     of nu de andere kant op zit (gedraaid). positions_per_label bevat ALLEEN
@@ -151,6 +151,10 @@ def close_when_trader_exits(portfolio: dict, positions_per_label: dict, current_
     for trade in portfolio["open_trades"]:
         posities = positions_per_label.get(trade["bron_wallet"])
         price = current_prices.get(trade["coin"])
+        if actieve_labels is not None and trade["bron_wallet"] not in actieve_labels and price is not None:
+            # trader is uit de lijst gehaald: trade sluiten op de actuele prijs
+            closed.append(_close(portfolio, trade, price, "trader_verwijderd", now_iso, log))
+            continue
         if posities is None or price is None:
             still_open.append(trade)
             continue

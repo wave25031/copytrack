@@ -254,6 +254,7 @@ REDEN_TEKST = {
     "take_profit": "take-profit geraakt",
     "trader_gesloten": "trader heeft gesloten, mee gesloten",
     "trader_gedraaid": "trader is van richting gedraaid, mee gesloten",
+    "trader_verwijderd": "trader is uit de volglijst gehaald, gesloten",
 }
 
 
@@ -305,7 +306,8 @@ def main():
     if current_prices:
         # --- Eerst: meesluiten als de gevolgde trader zelf sluit of draait (vóór het openen,
         # zodat een omdraai meteen in de nieuwe richting gekopieerd kan worden) ---
-        closed_trades = pp.close_when_trader_exits(portfolio, positions_per_label, current_prices, now_iso)
+        closed_trades = pp.close_when_trader_exits(portfolio, positions_per_label, current_prices, now_iso,
+                                                   actieve_labels={w["label"] for w in WALLETS})
         for sig in all_signals:
             if sig["actie"] not in ("NIEUWE_POSITIE", "RICHTING_OMGEDRAAID"):
                 continue
