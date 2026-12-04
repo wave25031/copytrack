@@ -30,6 +30,16 @@
       "tp_price": 0.090506,
       "grootte_usd": 60.87267028824112,
       "geopend_op": "2026-12-04T21:30:39.439131+00:00"
+    },
+    {
+      "coin": "SOL",
+      "richting": "LONG",
+      "bron_wallet": "trader_13",
+      "instapprijs": 56.3665,
+      "stop_price": 47.911525,
+      "tp_price": 73.27645000000001,
+      "grootte_usd": 60.87267028824112,
+      "geopend_op": "2026-12-04T23:00:47.962611+00:00"
     }
   ]
 }
