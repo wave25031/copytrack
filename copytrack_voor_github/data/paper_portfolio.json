@@ -1,5 +1,5 @@
 {
-  "capital": 913.0900543236168,
+  "capital": 903.9591537803806,
   "open_trades": [
     {
       "coin": "AAVE",
@@ -20,16 +20,6 @@
       "tp_price": 633.1919999999999,
       "grootte_usd": 59.8057548028515,
       "geopend_op": "2026-12-04T10:14:57.979982+00:00"
-    },
-    {
-      "coin": "FARTCOIN",
-      "richting": "LONG",
-      "bron_wallet": "trader_02",
-      "instapprijs": 0.06962,
-      "stop_price": 0.059177,
-      "tp_price": 0.090506,
-      "grootte_usd": 60.87267028824112,
-      "geopend_op": "2026-12-04T21:30:39.439131+00:00"
     },
     {
       "coin": "SOL",
