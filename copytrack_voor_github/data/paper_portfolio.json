@@ -30,6 +30,16 @@
       "tp_price": 73.27645000000001,
       "grootte_usd": 60.87267028824112,
       "geopend_op": "2026-12-04T23:00:47.962611+00:00"
+    },
+    {
+      "coin": "BTC",
+      "richting": "LONG",
+      "bron_wallet": "trader_14",
+      "instapprijs": 44458.5,
+      "stop_price": 37789.725,
+      "tp_price": 57796.05,
+      "grootte_usd": 60.16595880610256,
+      "geopend_op": "2026-12-05T03:45:29.505595+00:00"
     }
   ]
 }
