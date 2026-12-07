@@ -1,5 +1,5 @@
 {
-  "capital": 902.8683077967626,
+  "capital": 910.0342743819609,
   "open_trades": [
     {
       "coin": "AAVE",
@@ -10,16 +10,6 @@
       "tp_price": 70.5355,
       "grootte_usd": 62.664518299808535,
       "geopend_op": "2026-11-21T15:45:30.533628+00:00"
-    },
-    {
-      "coin": "ZEC",
-      "richting": "SHORT",
-      "bron_wallet": "trader_16",
-      "instapprijs": 904.56,
-      "stop_price": 1040.244,
-      "tp_price": 633.1919999999999,
-      "grootte_usd": 59.8057548028515,
-      "geopend_op": "2026-12-04T10:14:57.979982+00:00"
     },
     {
       "coin": "SOL",
