@@ -47,6 +47,7 @@ from config import (
 )
 import paper_portfolio as pp
 import top_traders
+import varianten
 from notifier import send_email_notification
 
 CSV_HEADER = [
@@ -333,6 +334,13 @@ def main():
         closed_trades = []
 
     pp.save_portfolio(portfolio)
+
+    # --- Stop-varianten B (25%) en C (geen stop) naast A (sinds 8 dec 2026) ---
+    try:
+        varianten.run(all_signals, positions_per_label, current_prices, now_iso,
+                      {w["label"] for w in WALLETS}, _richting_voor_paper_trade, portfolio)
+    except Exception as e:
+        print(f"WAARSCHUWING: varianten overgeslagen ({e})")
 
     # --- Top-traders: aparte portfolio + entry-logboek (sinds 13 nov 2026) ---
     try:

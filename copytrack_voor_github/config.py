@@ -45,6 +45,9 @@ PAPER_RISK_PCT_PER_TRADE = 0.01    # riskeer 1% van kapitaal per paper-trade
 # wallet met heel veel gelijktijdige signalen (zoals we bij trader_12 zagen)
 # het hele kapitaal in tientallen piepkleine plakjes knipt.
 MAX_OPEN_PAPER_TRADES = 15
+# Kosten (sinds 8 dec 2026): Hyperliquid taker-fee ~0,045% per kant + wat slippage.
+# Wordt bij elke gesloten paper-trade van het resultaat afgetrokken (in procentpunten).
+FEE_ROUND_TRIP_PCT = 0.10
 
 # Per coin maar 1 open paper-trade tegelijk, ongeacht hoeveel van de 12
 # wallets een signaal geven op diezelfde coin -- de eerste telt, de rest is

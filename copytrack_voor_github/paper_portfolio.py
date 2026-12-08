@@ -29,8 +29,10 @@ from datetime import datetime, timezone
 from config import (
     PAPER_PORTFOLIO_STATE_FILE, PAPER_TRADES_LOG_CSV, PAPER_START_CAPITAL,
     PAPER_STOP_LOSS_PCT, PAPER_TAKE_PROFIT_R, PAPER_RISK_PCT_PER_TRADE,
-    MAX_OPEN_PAPER_TRADES, PAPER_TAKE_PROFIT_ACTIEF,
+    MAX_OPEN_PAPER_TRADES, PAPER_TAKE_PROFIT_ACTIEF, FEE_ROUND_TRIP_PCT,
 )
+
+_STANDAARD = object()
 
 CSV_HEADER = [
     "geopend_op", "gesloten_op", "coin", "richting", "bron_wallet",
@@ -82,7 +84,8 @@ def has_open_trade(portfolio: dict, coin: str) -> bool:
 
 
 def open_paper_trade(portfolio: dict, coin: str, richting: str, current_price: float,
-                      bron_wallet: str, now_iso: str, max_open: int = MAX_OPEN_PAPER_TRADES) -> dict | None:
+                      bron_wallet: str, now_iso: str, max_open: int = MAX_OPEN_PAPER_TRADES,
+                      stop_pct=_STANDAARD) -> dict | None:
     """
     Opent een paper-trade als dat kan (niet al open op deze coin, portfolio
     niet vol, prijs bekend). Geeft de geopende trade terug, of None als er
@@ -96,14 +99,17 @@ def open_paper_trade(portfolio: dict, coin: str, richting: str, current_price: f
     if len(portfolio["open_trades"]) >= max_open:
         return None
 
+    # Grootte is altijd gebaseerd op de standaard-stop (15%), ook bij varianten met een andere
+    # stop, zodat alle varianten even grote trades doen en eerlijk te vergelijken zijn.
     position_fraction = min(1.0, PAPER_RISK_PCT_PER_TRADE / PAPER_STOP_LOSS_PCT) if PAPER_STOP_LOSS_PCT else 1.0
     grootte_usd = portfolio["capital"] * position_fraction
+    sp = PAPER_STOP_LOSS_PCT if stop_pct is _STANDAARD else stop_pct
 
     if richting == "LONG":
-        stop_price = current_price * (1 - PAPER_STOP_LOSS_PCT)
+        stop_price = current_price * (1 - sp) if sp else None
         tp_price = current_price * (1 + PAPER_STOP_LOSS_PCT * PAPER_TAKE_PROFIT_R)
     else:  # SHORT
-        stop_price = current_price * (1 + PAPER_STOP_LOSS_PCT)
+        stop_price = current_price * (1 + sp) if sp else None
         tp_price = current_price * (1 - PAPER_STOP_LOSS_PCT * PAPER_TAKE_PROFIT_R)
 
     trade = {
@@ -126,6 +132,8 @@ def _close(portfolio: dict, trade: dict, exit_price: float, reden: str, now_iso:
         resultaat_pct = (exit_price - trade["instapprijs"]) / trade["instapprijs"] * 100
     else:
         resultaat_pct = (trade["instapprijs"] - exit_price) / trade["instapprijs"] * 100
+    if trade.get("geopend_op", "") >= "2026-12-08":   # kosten tellen vanaf 8 dec 2026
+        resultaat_pct -= FEE_ROUND_TRIP_PCT
     resultaat_usd = trade["grootte_usd"] * (resultaat_pct / 100)
     portfolio["capital"] += resultaat_usd
     closed_trade = {
@@ -189,11 +197,12 @@ def check_and_close_trades(portfolio: dict, current_prices: dict, now_iso: str,
             continue
 
         hit_stop = hit_tp = False
+        geen_stop = trade.get("stop_price") is None
         if trade["richting"] == "LONG":
-            hit_stop = price <= trade["stop_price"]
+            hit_stop = (not geen_stop) and price <= trade["stop_price"]
             hit_tp = PAPER_TAKE_PROFIT_ACTIEF and price >= trade["tp_price"]
         else:  # SHORT
-            hit_stop = price >= trade["stop_price"]
+            hit_stop = (not geen_stop) and price >= trade["stop_price"]
             hit_tp = PAPER_TAKE_PROFIT_ACTIEF and price <= trade["tp_price"]
 
         if hit_stop or hit_tp:
