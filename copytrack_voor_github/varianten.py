@@ -49,7 +49,8 @@ def _init(key, cfg, basis):
 def run(all_signals, positions_per_label, prices, now_iso, actieve_labels, richting_fn, portfolio_a):
     if not os.path.exists(STARTFILE):
         with open(STARTFILE, "w") as f:
-            json.dump({"start": now_iso, "kapitaal_A": portfolio_a["capital"]}, f)
+            json.dump({"start": now_iso, "kapitaal_A": portfolio_a["capital"],
+                       "waarde_A": _waarde(portfolio_a, prices or {})}, f)
     res = {}
     for key, cfg in VARIANTEN.items():
         pf_path, log = _pad(key)
@@ -92,17 +93,18 @@ def _gesloten_sinds(log, start):
 def _overzicht(pf_a, res, prices, now_iso):
     st = json.load(open(STARTFILE))
     start, k0 = st["start"], st["kapitaal_A"]
+    w0 = st.get("waarde_A", k0)   # waarde incl. open trades bij de start
     rijen = [("A: stop 15% (gewone portfolio)", pf_a, "output/paper_trades_log.csv")]
     rijen += [(VARIANTEN[k]["naam"], res[k], _pad(k)[1]) for k in VARIANTEN]
     regels = ["# Stop-varianten naast elkaar", "",
               f"Bijgewerkt: {now_iso[:16].replace('T', ' ')} UTC. Gestart: {start[:16].replace('T', ' ')} UTC "
-              f"met ${k0:,.2f} en dezelfde open trades. Kosten: 0,10% per trade (vanaf 8 dec).", "",
+              f"met ${k0:,.2f} saldo (${w0:,.2f} incl. open trades) en dezelfde open trades. Kosten: 0,10% per trade (vanaf 8 dec).", "",
               "| Variant | Saldo | Incl. open trades | Sinds start | Gesloten | Winst | Stops | Open |",
               "|---|---|---|---|---|---|---|---|"]
     for naam, pf, log in rijen:
         g = _gesloten_sinds(log, start)
         w = _waarde(pf, prices)
-        regels.append(f"| {naam} | ${pf['capital']:,.2f} | ${w:,.2f} | {w - k0:+,.2f} | {len(g)} | "
+        regels.append(f"| {naam} | ${pf['capital']:,.2f} | ${w:,.2f} | {w - w0:+,.2f} | {len(g)} | "
                       f"{sum(float(r['resultaat_usd']) > 0 for r in g)} | "
                       f"{sum(r['reden_uitstap'] == 'stop_loss' for r in g)} | {len(pf['open_trades'])} |")
     with open(OVERZICHT, "w", encoding="utf-8") as f:
