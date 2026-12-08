@@ -1,0 +1,65 @@
+{
+  "capital": 910.0342743819609,
+  "open_trades": [
+    {
+      "coin": "AAVE",
+      "richting": "SHORT",
+      "bron_wallet": "trader_16",
+      "instapprijs": 100.765,
+      "stop_price": null,
+      "tp_price": 70.5355,
+      "grootte_usd": 62.664518299808535,
+      "geopend_op": "2026-11-21T15:45:30.533628+00:00"
+    },
+    {
+      "coin": "SOL",
+      "richting": "LONG",
+      "bron_wallet": "trader_13",
+      "instapprijs": 56.3665,
+      "stop_price": null,
+      "tp_price": 73.27645000000001,
+      "grootte_usd": 60.87267028824112,
+      "geopend_op": "2026-12-04T23:00:47.962611+00:00"
+    },
+    {
+      "coin": "BTC",
+      "richting": "SHORT",
+      "bron_wallet": "trader_08",
+      "instapprijs": 44738.5,
+      "stop_price": null,
+      "tp_price": 31316.949999999997,
+      "grootte_usd": 60.19122051978417,
+      "geopend_op": "2026-12-05T04:15:27.247990+00:00"
+    },
+    {
+      "coin": "FARTCOIN",
+      "richting": "SHORT",
+      "bron_wallet": "trader_02",
+      "instapprijs": 0.06038,
+      "stop_price": null,
+      "tp_price": 0.042266,
+      "grootte_usd": 60.19122051978417,
+      "geopend_op": "2026-12-06T15:30:39.308183+00:00"
+    },
+    {
+      "coin": "ETH",
+      "richting": "SHORT",
+      "bron_wallet": "trader_16",
+      "instapprijs": 1455.05,
+      "stop_price": null,
+      "tp_price": 1018.5349999999999,
+      "grootte_usd": 60.66895162546406,
+      "geopend_op": "2026-12-07T16:30:49.090169+00:00"
+    },
+    {
+      "coin": "NEAR",
+      "richting": "LONG",
+      "bron_wallet": "trader_16",
+      "instapprijs": 2.75055,
+      "stop_price": null,
+      "tp_price": 3.575715,
+      "grootte_usd": 60.66895162546406,
+      "geopend_op": "2026-12-07T16:30:49.090169+00:00"
+    }
+  ]
+}
