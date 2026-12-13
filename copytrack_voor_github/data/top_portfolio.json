@@ -10,6 +10,26 @@
       "tp_price": 31316.949999999997,
       "grootte_usd": 66.7552316235648,
       "geopend_op": "2026-12-05T04:15:27.247990+00:00"
+    },
+    {
+      "coin": "DOGE",
+      "richting": "SHORT",
+      "bron_wallet": "trader_08",
+      "instapprijs": 0.04779,
+      "stop_price": 0.05495849999999999,
+      "tp_price": 0.033453,
+      "grootte_usd": 66.7552316235648,
+      "geopend_op": "2026-12-13T01:00:43.011607+00:00"
+    },
+    {
+      "coin": "UNI",
+      "richting": "LONG",
+      "bron_wallet": "trader_08",
+      "instapprijs": 3.82665,
+      "stop_price": 3.2526525,
+      "tp_price": 4.974645,
+      "grootte_usd": 66.7552316235648,
+      "geopend_op": "2026-12-13T01:00:43.011607+00:00"
     }
   ]
 }
