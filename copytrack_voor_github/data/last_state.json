@@ -4,142 +4,142 @@
     "BTC": {
       "szi": -18.50345,
       "entry_px": 66490.6,
-      "position_value_usd": 881744.90285
+      "position_value_usd": 884205.8617
     },
     "ETH": {
       "szi": -28.3584,
       "entry_px": 1676.34,
-      "position_value_usd": 41842.8192
+      "position_value_usd": 42061.17888
     },
     "SOL": {
       "szi": 827.66,
       "entry_px": 80.9431,
-      "position_value_usd": 47731.97986
+      "position_value_usd": 47846.19694
     },
     "BNB": {
       "szi": -295.806,
       "entry_px": 579.952,
-      "position_value_usd": 133228.06434
+      "position_value_usd": 133281.30942
     },
     "DOGE": {
       "szi": -85.0,
       "entry_px": 0.090679,
-      "position_value_usd": 4.101505
+      "position_value_usd": 4.1089
     },
     "SUI": {
       "szi": 65467.6,
       "entry_px": 1.05139,
-      "position_value_usd": 37901.157668
+      "position_value_usd": 37951.56772
     },
     "XRP": {
       "szi": -298.0,
       "entry_px": 1.081744,
-      "position_value_usd": 235.2561
+      "position_value_usd": 235.257292
     },
     "APT": {
       "szi": -377.57,
       "entry_px": 5.6917,
-      "position_value_usd": 128.487071
+      "position_value_usd": 128.977912
     },
     "UNI": {
       "szi": -453.1,
       "entry_px": 7.52536,
-      "position_value_usd": 1810.76884
+      "position_value_usd": 1816.74976
     },
     "TAO": {
       "szi": 147.359,
       "entry_px": 244.396,
-      "position_value_usd": 21993.33075
+      "position_value_usd": 22006.59306
     },
     "ENA": {
       "szi": -9396194.0,
       "entry_px": 0.105679,
-      "position_value_usd": 971472.49766
+      "position_value_usd": 979083.4148
     },
     "POPCAT": {
       "szi": -27.0,
       "entry_px": 0.481605,
-      "position_value_usd": 0.658125
+      "position_value_usd": 0.659448
     },
     "HYPE": {
       "szi": -423.23,
       "entry_px": 82.4584,
-      "position_value_usd": 25851.31163
+      "position_value_usd": 25876.2822
     },
     "MOVE": {
       "szi": -4525.0,
       "entry_px": 0.071702,
-      "position_value_usd": 16.53435
+      "position_value_usd": 16.5796
     },
     "USUAL": {
       "szi": -72.6,
       "entry_px": 0.25009,
-      "position_value_usd": 0.695508
+      "position_value_usd": 0.698412
     },
     "FARTCOIN": {
-      "szi": -901126.9,
+      "szi": -896127.0,
       "entry_px": 0.06021,
-      "position_value_usd": 52986.26172
+      "position_value_usd": 52737.07395
     },
     "SPX": {
       "szi": -212.0,
       "entry_px": 1.05809,
-      "position_value_usd": 50.11044
+      "position_value_usd": 50.44328
     },
     "TRUMP": {
       "szi": -266.9,
       "entry_px": 6.12499,
-      "position_value_usd": 201.875153
+      "position_value_usd": 201.69633
     },
     "MELANIA": {
       "szi": -5451.5,
       "entry_px": 0.47508,
-      "position_value_usd": 241.774025
+      "position_value_usd": 241.82854
     },
     "BERA": {
       "szi": 2072.5,
       "entry_px": 2.63242,
-      "position_value_usd": 137.614
+      "position_value_usd": 137.344575
     },
     "LAYER": {
       "szi": -906.0,
       "entry_px": 0.196106,
-      "position_value_usd": 31.878516
+      "position_value_usd": 31.85496
     },
     "PAXG": {
       "szi": 0.439,
       "entry_px": 4071.524,
-      "position_value_usd": 1622.2806
+      "position_value_usd": 1622.8952
     },
     "PUMP": {
       "szi": 1355871.0,
       "entry_px": 0.002458,
-      "position_value_usd": 3340.866144
+      "position_value_usd": 3353.068983
     },
     "XPL": {
       "szi": -404885.0,
       "entry_px": 0.093251,
-      "position_value_usd": 10738.764855
+      "position_value_usd": 10795.448755
     },
     "WLFI": {
       "szi": -830.0,
       "entry_px": 0.202418,
-      "position_value_usd": 5.27216
+      "position_value_usd": 5.26801
     },
     "ASTER": {
       "szi": -57432.0,
       "entry_px": 0.687241,
-      "position_value_usd": 22780.97712
+      "position_value_usd": 22844.784072
     },
     "ZEC": {
       "szi": 23.05,
       "entry_px": 509.8619,
-      "position_value_usd": 16565.8045
+      "position_value_usd": 16651.53206
     },
     "LIT": {
       "szi": 15949.0,
       "entry_px": 4.276217,
-      "position_value_usd": 33588.594
+      "position_value_usd": 33688.977006
     }
   },
   "0xb83de012dba672c76a7dbbbf3e459cb59d7d6e36": {},
@@ -147,67 +147,67 @@
     "BTC": {
       "szi": -400.0,
       "entry_px": 77001.5,
-      "position_value_usd": 19064400.0
+      "position_value_usd": 19113600.0
     },
     "ETH": {
       "szi": -13950.0,
       "entry_px": 2443.6,
-      "position_value_usd": 20587410.0
+      "position_value_usd": 20689245.0
     },
     "ATOM": {
       "szi": -24600.0,
       "entry_px": 10.1735,
-      "position_value_usd": 24171.96
+      "position_value_usd": 24262.98
     },
     "SOL": {
       "szi": -29220.0,
       "entry_px": 93.2845,
-      "position_value_usd": 1684971.3
+      "position_value_usd": 1689132.228
     },
     "AVAX": {
       "szi": -9870.0,
       "entry_px": 49.454,
-      "position_value_usd": 56828.499
+      "position_value_usd": 56910.42
     },
     "BNB": {
       "szi": -128.0,
       "entry_px": 697.335,
-      "position_value_usd": 57647.36
+      "position_value_usd": 57672.96
     },
     "OP": {
       "szi": -76500.0,
       "entry_px": 2.26298,
-      "position_value_usd": 4801.14
+      "position_value_usd": 4811.85
     },
     "ARB": {
       "szi": -499000.0,
       "entry_px": 0.96678,
-      "position_value_usd": 50359.08
+      "position_value_usd": 50688.42
     },
     "DOGE": {
       "szi": -28166000.0,
       "entry_px": 0.095443,
-      "position_value_usd": 1359150.33
+      "position_value_usd": 1361544.44
     },
     "kPEPE": {
       "szi": -128400000.0,
       "entry_px": 0.0038,
-      "position_value_usd": 473154.0
+      "position_value_usd": 471484.8
     },
     "CRV": {
       "szi": -267400.0,
       "entry_px": 0.80767,
-      "position_value_usd": 34141.632
+      "position_value_usd": 34122.914
     },
     "LINK": {
       "szi": -195500.0,
       "entry_px": 11.54211,
-      "position_value_usd": 1420620.3
+      "position_value_usd": 1426934.95
     },
     "STX": {
       "szi": -100800.0,
       "entry_px": 2.02824,
-      "position_value_usd": 20190.24
+      "position_value_usd": 20236.608
     },
     "XRP": {
       "szi": -2403000.0,
@@ -217,184 +217,184 @@
     "AAVE": {
       "szi": -15721.0,
       "entry_px": 118.4015,
-      "position_value_usd": 1421272.726
+      "position_value_usd": 1429405.1993
     },
     "TRX": {
       "szi": -184000.0,
       "entry_px": 0.316884,
-      "position_value_usd": 50918.688
+      "position_value_usd": 50885.2
     },
     "kSHIB": {
       "szi": -19075000.0,
       "entry_px": 0.014903,
-      "position_value_usd": 62527.85
+      "position_value_usd": 62623.225
     },
     "UNI": {
       "szi": -131000.0,
       "entry_px": 8.05042,
-      "position_value_usd": 523515.3
+      "position_value_usd": 525231.4
     },
     "SEI": {
       "szi": -140000.0,
       "entry_px": 0.589749,
-      "position_value_usd": 4228.7
+      "position_value_usd": 4246.2
     },
     "ZRO": {
       "szi": -571400.0,
       "entry_px": 1.30729,
-      "position_value_usd": 373552.75
+      "position_value_usd": 373581.32
     },
     "NEAR": {
       "szi": -909400.0,
       "entry_px": 3.26165,
-      "position_value_usd": 2312149.5
+      "position_value_usd": 2316787.44
     },
     "FIL": {
       "szi": -19600.0,
       "entry_px": 7.90791,
-      "position_value_usd": 7968.38
+      "position_value_usd": 8003.856
     },
     "kBONK": {
       "szi": -2380000.0,
       "entry_px": 0.024837,
-      "position_value_usd": 4502.96
+      "position_value_usd": 4524.38
     },
     "ONDO": {
       "szi": -1805000.0,
       "entry_px": 0.44836,
-      "position_value_usd": 390024.4
+      "position_value_usd": 392479.2
     },
     "TAO": {
       "szi": -1890.0,
       "entry_px": 321.714,
-      "position_value_usd": 282082.5
+      "position_value_usd": 282328.2
     },
     "kFLOKI": {
       "szi": -515000.0,
       "entry_px": 0.230632,
-      "position_value_usd": 7491.19
+      "position_value_usd": 7452.565
     },
     "ETHFI": {
       "szi": -117000.0,
       "entry_px": 0.60365,
-      "position_value_usd": 41549.04
+      "position_value_usd": 41630.94
     },
     "ENA": {
       "szi": -7000000.0,
       "entry_px": 0.520929,
-      "position_value_usd": 723940.0
+      "position_value_usd": 729330.0
     },
     "POL": {
       "szi": -176000.0,
       "entry_px": 0.719196,
-      "position_value_usd": 10894.576
+      "position_value_usd": 10915.696
     },
     "MOODENG": {
       "szi": -1796000.0,
       "entry_px": 0.471415,
-      "position_value_usd": 44495.9
+      "position_value_usd": 44614.436
     },
     "GRASS": {
       "szi": -20000.0,
       "entry_px": 0.45442,
-      "position_value_usd": 6260.6
+      "position_value_usd": 6269.8
     },
     "HYPE": {
       "szi": -433080.0,
       "entry_px": 28.7925,
-      "position_value_usd": 26449841.304
+      "position_value_usd": 26478511.2
     },
     "VIRTUAL": {
       "szi": -94500.0,
       "entry_px": 2.33415,
-      "position_value_usd": 24896.025
+      "position_value_usd": 24968.79
     },
     "PENGU": {
       "szi": -6993000.0,
       "entry_px": 0.028834,
-      "position_value_usd": 22629.348
+      "position_value_usd": 22727.25
     },
     "FARTCOIN": {
       "szi": -7341700.0,
       "entry_px": 0.63634,
-      "position_value_usd": 431618.543
+      "position_value_usd": 431251.458
     },
     "SPX": {
       "szi": -139500.0,
       "entry_px": 1.67172,
-      "position_value_usd": 32969.43
+      "position_value_usd": 33192.63
     },
     "VVV": {
       "szi": -15800.0,
       "entry_px": 14.7728,
-      "position_value_usd": 369332.9
+      "position_value_usd": 372453.4
     },
     "INIT": {
       "szi": -100000.0,
       "entry_px": 0.810288,
-      "position_value_usd": 14740.0
+      "position_value_usd": 14122.5
     },
     "SYRUP": {
       "szi": -30000.0,
       "entry_px": 0.549201,
-      "position_value_usd": 2040.12
+      "position_value_usd": 2053.59
     },
     "PUMP": {
       "szi": -1277810000.0,
       "entry_px": 0.004715,
-      "position_value_usd": 3148523.84
+      "position_value_usd": 3160024.13
     },
     "XPL": {
       "szi": -2100000.0,
       "entry_px": 0.104139,
-      "position_value_usd": 55694.1
+      "position_value_usd": 55986.0
     },
     "ASTER": {
       "szi": -100000.0,
       "entry_px": 0.6912,
-      "position_value_usd": 39671.0
+      "position_value_usd": 39777.1
     },
     "APEX": {
       "szi": -264770.0,
       "entry_px": 2.45974,
-      "position_value_usd": 36673.2927
+      "position_value_usd": 36760.6668
     },
     "2Z": {
       "szi": -1526000.0,
       "entry_px": 0.623842,
-      "position_value_usd": 20408.724
+      "position_value_usd": 20474.342
     },
     "ZEC": {
       "szi": -5227.0,
       "entry_px": 833.4375,
-      "position_value_usd": 3756906.25
+      "position_value_usd": 3775723.45
     },
     "MON": {
       "szi": -28000000.0,
       "entry_px": 0.030434,
-      "position_value_usd": 193592.0
+      "position_value_usd": 194040.0
     },
     "CHIP": {
       "szi": -397500.0,
       "entry_px": 0.078822,
-      "position_value_usd": 7591.0575
+      "position_value_usd": 7598.2125
     },
     "CASHCAT": {
       "szi": -5600517.0,
       "entry_px": 0.116438,
-      "position_value_usd": 290683.633851
+      "position_value_usd": 292201.373958
     }
   },
   "0xd47587702a91731dc1089b5db0932cf820151a91": {
     "UNI": {
       "szi": -92150.0,
       "entry_px": 5.38747,
-      "position_value_usd": 368259.045
+      "position_value_usd": 369466.21
     },
     "HYPE": {
       "szi": -101408.33,
       "entry_px": 54.6343,
-      "position_value_usd": 6193392.064754
+      "position_value_usd": 6200105.2962
     }
   },
   "0x4f7634c03ec4e87e14725c84913ade523c6fad5a": {},
@@ -402,104 +402,104 @@
     "SUI": {
       "szi": 15308.1,
       "entry_px": 1.02525,
-      "position_value_usd": 8866.298439
+      "position_value_usd": 8874.258651
     },
     "kPEPE": {
       "szi": -405046.0,
       "entry_px": 0.003653,
-      "position_value_usd": 1492.999556
+      "position_value_usd": 1487.328912
     },
     "UNI": {
       "szi": -344.0,
       "entry_px": 5.81807,
-      "position_value_usd": 1375.1056
+      "position_value_usd": 1379.0616
     },
     "BLUR": {
       "szi": 39328.0,
       "entry_px": 0.007628,
-      "position_value_usd": 131.55216
+      "position_value_usd": 131.709472
     },
     "NEAR": {
       "szi": 31394.3,
       "entry_px": 4.39448,
-      "position_value_usd": 79854.54148
+      "position_value_usd": 79980.11868
     },
     "TAO": {
       "szi": 6.364,
       "entry_px": 233.687,
-      "position_value_usd": 950.01792
+      "position_value_usd": 950.65432
     },
     "HYPE": {
       "szi": -131.55,
       "entry_px": 69.9204,
-      "position_value_usd": 8034.2847
+      "position_value_usd": 8041.51995
     },
     "FARTCOIN": {
       "szi": -179313.9,
       "entry_px": 0.22064,
-      "position_value_usd": 10545.450459
+      "position_value_usd": 10534.691625
     },
     "PUMP": {
       "szi": 205834.0,
       "entry_px": 0.004877,
-      "position_value_usd": 507.174976
+      "position_value_usd": 509.027482
     },
     "ASTER": {
       "szi": 3523.0,
       "entry_px": 0.697158,
-      "position_value_usd": 1397.71502
+      "position_value_usd": 1401.347233
     },
     "APEX": {
       "szi": -75069.0,
       "entry_px": 0.324533,
-      "position_value_usd": 10397.80719
+      "position_value_usd": 10422.57996
     },
     "ZEC": {
       "szi": -0.27,
       "entry_px": 797.2105,
-      "position_value_usd": 194.1975
+      "position_value_usd": 195.0102
     },
     "LIT": {
       "szi": -821.0,
       "entry_px": 1.913464,
-      "position_value_usd": 1729.5186
+      "position_value_usd": 1733.2952
     },
     "XMR": {
       "szi": 0.563,
       "entry_px": 594.02,
-      "position_value_usd": 194.52213
+      "position_value_usd": 194.88245
     },
     "AZTEC": {
       "szi": -18066.0,
       "entry_px": 0.025353,
-      "position_value_usd": 154.337838
+      "position_value_usd": 155.584392
     }
   },
   "0x939f95036d2e7b6d7419ec072bf9d967352204d2": {
     "BTC": {
       "szi": -97.0,
       "entry_px": 44496.3,
-      "position_value_usd": 4625251.0
+      "position_value_usd": 4635048.0
     },
     "ETH": {
       "szi": 6390.2042,
       "entry_px": 1494.69,
-      "position_value_usd": 9433858.46046
+      "position_value_usd": 9477311.84902
     },
     "DOGE": {
       "szi": -10456750.0,
       "entry_px": 0.048171,
-      "position_value_usd": 504862.34675
+      "position_value_usd": 505479.295
     },
     "UNI": {
       "szi": 130934.6,
       "entry_px": 3.964,
-      "position_value_usd": 523397.97004
+      "position_value_usd": 524877.53102
     },
     "HYPE": {
       "szi": -176322.03,
       "entry_px": 58.7955,
-      "position_value_usd": 10768691.66022
+      "position_value_usd": 10778389.37187
     }
   },
   "0x5b5d51203a0f9079f8aeb098a6523a13f298c060": {},
@@ -507,302 +507,302 @@
     "BTC": {
       "szi": 0.90282,
       "entry_px": 64656.1,
-      "position_value_usd": 43045.55478
+      "position_value_usd": 43140.35088
     },
     "ETH": {
       "szi": 0.6197,
       "entry_px": 2471.84,
-      "position_value_usd": 914.86311
+      "position_value_usd": 919.07707
     },
     "SOL": {
       "szi": 2660.36,
       "entry_px": 118.9872,
-      "position_value_usd": 153489.4702
+      "position_value_usd": 153788.494664
     },
     "AVAX": {
       "szi": 0.42,
       "entry_px": 6.4048,
-      "position_value_usd": 2.41899
+      "position_value_usd": 2.421594
     },
     "BNB": {
       "szi": -10.957,
       "entry_px": 699.51,
-      "position_value_usd": 4936.01893
+      "position_value_usd": 4936.89549
     },
     "LTC": {
       "szi": -10122.11,
       "entry_px": 49.0137,
-      "position_value_usd": 407445.29383
+      "position_value_usd": 408346.16162
     },
     "DOGE": {
       "szi": -126835.0,
       "entry_px": 0.094305,
-      "position_value_usd": 6122.959625
+      "position_value_usd": 6131.2039
     },
     "SUI": {
       "szi": 443177.2,
       "entry_px": 1.00424,
-      "position_value_usd": 256705.961328
+      "position_value_usd": 256914.254612
     },
     "LINK": {
       "szi": 8081.4,
       "entry_px": 11.24528,
-      "position_value_usd": 58749.35358
+      "position_value_usd": 58987.75488
     },
     "XRP": {
       "szi": 69109.0,
       "entry_px": 1.370225,
-      "position_value_usd": 54578.83275
+      "position_value_usd": 54565.01095
     },
     "AAVE": {
       "szi": -2500.13,
       "entry_px": 125.37,
-      "position_value_usd": 226086.7559
+      "position_value_usd": 227336.8209
     },
     "WLD": {
       "szi": -1058800.3,
       "entry_px": 0.5451,
-      "position_value_usd": 219701.06225
+      "position_value_usd": 220198.698391
     },
     "TRX": {
       "szi": 127057.0,
       "entry_px": 0.326283,
-      "position_value_usd": 35161.75418
+      "position_value_usd": 35136.34278
     },
     "UNI": {
       "szi": 44619.6,
       "entry_px": 6.94967,
-      "position_value_usd": 178357.92708
+      "position_value_usd": 178866.59052
     },
     "SEI": {
       "szi": 82310.0,
       "entry_px": 0.051721,
-      "position_value_usd": 2487.16127
+      "position_value_usd": 2496.4623
     },
     "ADA": {
       "szi": 5803927.0,
       "entry_px": 0.200005,
-      "position_value_usd": 729031.27047
+      "position_value_usd": 731410.88054
     },
     "FET": {
       "szi": 425243.0,
       "entry_px": 0.141174,
-      "position_value_usd": 36595.562094
+      "position_value_usd": 36826.469043
     },
     "NEAR": {
       "szi": -8743.9,
       "entry_px": 2.47726,
-      "position_value_usd": 22241.85843
+      "position_value_usd": 22277.70842
     },
     "ONDO": {
       "szi": -495796.0,
       "entry_px": 0.437926,
-      "position_value_usd": 107181.17928
+      "position_value_usd": 107810.8402
     },
     "STRK": {
       "szi": 3848252.0,
       "entry_px": 0.03614,
-      "position_value_usd": 152159.88408
+      "position_value_usd": 156239.0312
     },
     "TAO": {
       "szi": -23.049,
       "entry_px": 248.288,
-      "position_value_usd": 3440.98521
+      "position_value_usd": 3443.05962
     },
     "ENA": {
       "szi": -232376.0,
       "entry_px": 0.165007,
-      "position_value_usd": 24053.23976
+      "position_value_usd": 24213.5792
     },
     "POL": {
       "szi": 523888.0,
       "entry_px": 0.091266,
-      "position_value_usd": 32442.288288
+      "position_value_usd": 32492.057648
     },
     "PNUT": {
       "szi": 439798.3,
       "entry_px": 0.04496,
-      "position_value_usd": 9996.615359
+      "position_value_usd": 10031.799223
     },
     "XLM": {
       "szi": 419981.0,
       "entry_px": 0.225272,
-      "position_value_usd": 51838.25483
+      "position_value_usd": 51867.6535
     },
     "ALGO": {
       "szi": -1389032.0,
       "entry_px": 0.090501,
-      "position_value_usd": 130985.7176
+      "position_value_usd": 131435.763968
     },
     "HYPE": {
       "szi": -0.34,
       "entry_px": 88.3558,
-      "position_value_usd": 20.76686
+      "position_value_usd": 20.78386
     },
     "FARTCOIN": {
       "szi": 2733.0,
       "entry_px": 0.36652,
-      "position_value_usd": 160.75506
+      "position_value_usd": 160.64574
     },
     "BIO": {
       "szi": -7115.0,
       "entry_px": 0.033552,
-      "position_value_usd": 88.85212
+      "position_value_usd": 89.129605
     },
     "VVV": {
       "szi": -42359.64,
       "entry_px": 17.6196,
-      "position_value_usd": 990580.1814
+      "position_value_usd": 998416.7148
     },
     "PUMP": {
       "szi": -9121539.0,
       "entry_px": 0.002855,
-      "position_value_usd": 22484.593635
+      "position_value_usd": 22557.565947
     },
     "ZEC": {
       "szi": -87.8,
       "entry_px": 1325.7336,
-      "position_value_usd": 63159.808
+      "position_value_usd": 63416.184
     },
     "ICP": {
       "szi": 37216.8,
       "entry_px": 2.24369,
-      "position_value_usd": 55691.21952
+      "position_value_usd": 56106.559008
     },
     "LIT": {
       "szi": 1365.0,
       "entry_px": 2.579297,
-      "position_value_usd": 2875.6455
+      "position_value_usd": 2881.9245
     },
     "XMR": {
       "szi": 173.029,
       "entry_px": 594.002,
-      "position_value_usd": 59752.10457
+      "position_value_usd": 59890.52777
     },
     "GRAM": {
       "szi": -140899.0,
       "entry_px": 1.362973,
-      "position_value_usd": 108895.060241
+      "position_value_usd": 108881.11124
     }
   },
   "0xa87a233e8a7d8951ff790a2e39738086cb5f71b7": {},
   "0x2d23b731e5f04996a2dfdbe434c7d922afdb5e00": {
     "BTC": {
-      "szi": -62.73765,
-      "entry_px": 49006.0,
-      "position_value_usd": 2991268.41435
+      "szi": -65.87697,
+      "entry_px": 48947.7,
+      "position_value_usd": 3147865.13448
     },
     "ETH": {
       "szi": -1755.5314,
       "entry_px": 1481.07,
-      "position_value_usd": 2591691.00582
+      "position_value_usd": 2603979.72562
     },
     "SOL": {
       "szi": -41326.5,
       "entry_px": 60.1776,
-      "position_value_usd": 2384332.4175
+      "position_value_usd": 2389084.965
     }
   },
   "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05": {
     "BTC": {
       "szi": 15.0,
       "entry_px": 49813.3,
-      "position_value_usd": 715215.0
+      "position_value_usd": 716785.5
     },
     "ETH": {
       "szi": 5347.4459,
       "entry_px": 1320.27,
-      "position_value_usd": 7896573.36053
+      "position_value_usd": 7932401.24806
     },
     "SOL": {
       "szi": 7812.5,
       "entry_px": 56.2934,
-      "position_value_usd": 450796.875
+      "position_value_usd": 451640.625
     },
     "AVAX": {
       "szi": -12091.83,
       "entry_px": 42.1163,
-      "position_value_usd": 69658.614264
+      "position_value_usd": 69717.864231
     },
     "SUI": {
       "szi": -63739.9,
       "entry_px": 2.31644,
-      "position_value_usd": 36926.436267
+      "position_value_usd": 36950.657429
     },
     "kPEPE": {
       "szi": -96500000.0,
       "entry_px": 0.007044,
-      "position_value_usd": 355795.5
+      "position_value_usd": 354348.0
     },
     "CRV": {
       "szi": -441827.7,
       "entry_px": 0.32045,
-      "position_value_usd": 56447.906952
+      "position_value_usd": 56377.21452
     },
     "LINK": {
       "szi": -69261.2,
       "entry_px": 14.08033,
-      "position_value_usd": 503632.8158
+      "position_value_usd": 505530.57268
     },
     "XRP": {
       "szi": -696000.0,
       "entry_px": 1.493915,
-      "position_value_usd": 549742.56
+      "position_value_usd": 549596.4
     },
     "AAVE": {
       "szi": -9133.75,
       "entry_px": 131.4882,
-      "position_value_usd": 826156.82125
+      "position_value_usd": 830486.21875
     },
     "kSHIB": {
       "szi": -12000000.0,
       "entry_px": 0.015504,
-      "position_value_usd": 39348.0
+      "position_value_usd": 39396.0
     },
     "UNI": {
       "szi": -61310.7,
       "entry_px": 9.1886,
-      "position_value_usd": 245175.35823
+      "position_value_usd": 245941.74198
     },
     "ADA": {
       "szi": -1086001.0,
       "entry_px": 0.709813,
-      "position_value_usd": 136477.74567
+      "position_value_usd": 136846.98601
     },
     "PENDLE": {
       "szi": -155378.0,
       "entry_px": 5.502951,
-      "position_value_usd": 148096.98692
+      "position_value_usd": 148432.448022
     },
     "NEAR": {
       "szi": -48872.7,
       "entry_px": 3.29351,
-      "position_value_usd": 124332.1488
+      "position_value_usd": 124508.09052
     },
     "FIL": {
       "szi": -143000.0,
       "entry_px": 3.18908,
-      "position_value_usd": 58175.26
+      "position_value_usd": 58398.34
     },
     "STRK": {
       "szi": -4500000.0,
       "entry_px": 0.13637,
-      "position_value_usd": 178290.0
+      "position_value_usd": 182925.0
     },
     "GRASS": {
       "szi": -238431.2,
       "entry_px": 2.86895,
-      "position_value_usd": 74695.726336
+      "position_value_usd": 74733.875328
     },
     "HYPE": {
       "szi": -31602.78,
       "entry_px": 82.7053,
-      "position_value_usd": 1930297.8024
+      "position_value_usd": 1931625.11916
     },
     "ZEC": {
       "szi": 2497.77,
       "entry_px": 793.7711,
-      "position_value_usd": 1796945.6934
+      "position_value_usd": 1804414.0257
     }
   },
   "0x5d2f4460ac3514ada79f5d9838916e508ab39bb7": {},
@@ -811,12 +811,12 @@
     "AAVE": {
       "szi": -66817.78,
       "entry_px": 93.528,
-      "position_value_usd": 6043267.29432
+      "position_value_usd": 6075453.418946
     },
     "XMR": {
       "szi": -6766.575,
       "entry_px": 329.201,
-      "position_value_usd": 2337039.6735
+      "position_value_usd": 2341492.07985
     }
   },
   "0xc59498175d6d317642aeb97f895a7ce1aa992191": {},
@@ -937,97 +937,97 @@
     "BTC": {
       "szi": 70.36847,
       "entry_px": 109632.3,
-      "position_value_usd": 3355168.6496
+      "position_value_usd": 3362416.60201
     },
     "SOL": {
       "szi": 177.28,
       "entry_px": 92.355,
-      "position_value_usd": 10230.11968
+      "position_value_usd": 10247.31584
     },
     "AVAX": {
       "szi": -855.0,
       "entry_px": 30.2927,
-      "position_value_usd": 4925.484
+      "position_value_usd": 4929.075
     },
     "LTC": {
       "szi": -1228.8,
       "entry_px": 102.4777,
-      "position_value_usd": 49491.1488
+      "position_value_usd": 49564.8768
     },
     "XRP": {
       "szi": -58718.0,
       "entry_px": 2.484806,
-      "position_value_usd": 46381.3482
+      "position_value_usd": 46364.90716
     },
     "SEI": {
       "szi": 345556.0,
       "entry_px": 0.254627,
-      "position_value_usd": 10446.503436
+      "position_value_usd": 10482.095704
     },
     "RUNE": {
       "szi": -40000.0,
       "entry_px": 3.48012,
-      "position_value_usd": 17602.4
+      "position_value_usd": 17731.2
     },
     "kBONK": {
       "szi": -9994867.0,
       "entry_px": 0.025346,
-      "position_value_usd": 18930.278098
+      "position_value_usd": 19000.242167
     },
     "TAO": {
       "szi": -89.367,
       "entry_px": 350.69,
-      "position_value_usd": 13344.28044
+      "position_value_usd": 13349.64246
     },
     "RENDER": {
       "szi": -7603.8,
       "entry_px": 6.46069,
-      "position_value_usd": 8145.95094
+      "position_value_usd": 8142.90942
     },
     "kNEIRO": {
       "szi": -59953.2,
       "entry_px": 0.93627,
-      "position_value_usd": 2292.010836
+      "position_value_usd": 2300.404284
     },
     "GRASS": {
       "szi": -124823.4,
       "entry_px": 1.70294,
-      "position_value_usd": 39100.93005
+      "position_value_usd": 39123.398262
     },
     "PURR": {
       "szi": -60000.0,
       "entry_px": 0.14,
-      "position_value_usd": 3529.86
+      "position_value_usd": 3539.58
     },
     "VIRTUAL": {
       "szi": 168157.8,
       "entry_px": 1.33135,
-      "position_value_usd": 44329.759236
+      "position_value_usd": 44427.29076
     },
     "PENGU": {
       "szi": -14280400.0,
       "entry_px": 0.033503,
-      "position_value_usd": 46239.9352
+      "position_value_usd": 46397.0196
     },
     "USUAL": {
       "szi": 1759594.0,
       "entry_px": 0.32496,
-      "position_value_usd": 16856.91052
+      "position_value_usd": 16927.29428
     },
     "FARTCOIN": {
       "szi": -179092.8,
       "entry_px": 1.08325,
-      "position_value_usd": 10539.61128
+      "position_value_usd": 10530.65664
     },
     "AIXBT": {
       "szi": -220000.0,
       "entry_px": 0.474231,
-      "position_value_usd": 2193.4
+      "position_value_usd": 2201.54
     },
     "BERA": {
       "szi": 131236.3,
       "entry_px": 3.56581,
-      "position_value_usd": 8718.027409
+      "position_value_usd": 8698.341964
     }
   },
   "0x7839e2f2c375dd2935193f2736167514efff9916": {},
@@ -1054,7 +1054,7 @@
     "BTC": {
       "szi": -150.0,
       "entry_px": 45512.4,
-      "position_value_usd": 7154250.0
+      "position_value_usd": 7166550.0
     }
   },
   "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3": {
