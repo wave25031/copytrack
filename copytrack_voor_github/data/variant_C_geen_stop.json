@@ -80,6 +80,16 @@
       "tp_price": 1040.235,
       "grootte_usd": 60.98175188378618,
       "geopend_op": "2026-12-13T05:30:39.046087+00:00"
+    },
+    {
+      "coin": "HYPE",
+      "richting": "SHORT",
+      "bron_wallet": "thank_you_jeff",
+      "instapprijs": 61.8965,
+      "stop_price": null,
+      "tp_price": 43.32755,
+      "grootte_usd": 60.98175188378618,
+      "geopend_op": "2026-12-14T12:45:37.431394+00:00"
     }
   ]
 }
