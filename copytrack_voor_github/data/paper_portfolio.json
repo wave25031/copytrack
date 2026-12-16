@@ -1,5 +1,5 @@
 {
-  "capital": 915.1708034278885,
+  "capital": 915.9828506076753,
   "open_trades": [
     {
       "coin": "AAVE",
@@ -83,13 +83,13 @@
     },
     {
       "coin": "PNUT",
-      "richting": "LONG",
+      "richting": "SHORT",
       "bron_wallet": "trader_13",
-      "instapprijs": 0.01188,
-      "stop_price": 0.010098,
-      "tp_price": 0.015444000000000001,
-      "grootte_usd": 61.011386895192565,
-      "geopend_op": "2026-12-16T18:00:52.414855+00:00"
+      "instapprijs": 0.01205,
+      "stop_price": 0.013857499999999998,
+      "tp_price": 0.008435,
+      "grootte_usd": 61.065523373845025,
+      "geopend_op": "2026-12-16T18:45:29.704333+00:00"
     }
   ]
 }
