@@ -1,5 +1,5 @@
 {
-  "capital": 923.7260096482618,
+  "capital": 920.605795666365,
   "open_trades": [
     {
       "coin": "AAVE",
@@ -30,16 +30,6 @@
       "tp_price": 31316.949999999997,
       "grootte_usd": 60.19122051978417,
       "geopend_op": "2026-12-05T04:15:27.247990+00:00"
-    },
-    {
-      "coin": "FARTCOIN",
-      "richting": "SHORT",
-      "bron_wallet": "trader_02",
-      "instapprijs": 0.06038,
-      "stop_price": null,
-      "tp_price": 0.042266,
-      "grootte_usd": 60.19122051978417,
-      "geopend_op": "2026-12-06T15:30:39.308183+00:00"
     },
     {
       "coin": "XMR",
@@ -90,6 +80,16 @@
       "tp_price": 46.52199999999999,
       "grootte_usd": 61.58173397655079,
       "geopend_op": "2026-12-17T02:30:47.707719+00:00"
+    },
+    {
+      "coin": "FARTCOIN",
+      "richting": "LONG",
+      "bron_wallet": "trader_02",
+      "instapprijs": 0.06351,
+      "stop_price": null,
+      "tp_price": 0.082563,
+      "grootte_usd": 61.373719711091,
+      "geopend_op": "2026-12-17T12:30:37.470956+00:00"
     }
   ]
 }
