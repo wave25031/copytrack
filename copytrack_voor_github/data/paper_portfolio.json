@@ -1,5 +1,5 @@
 {
-  "capital": 915.5760723633374,
+  "capital": 914.3034091910317,
   "open_trades": [
     {
       "coin": "AAVE",
@@ -62,16 +62,6 @@
       "geopend_op": "2026-12-13T01:00:43.011607+00:00"
     },
     {
-      "coin": "HYPE",
-      "richting": "SHORT",
-      "bron_wallet": "thank_you_jeff",
-      "instapprijs": 66.46,
-      "stop_price": 76.42899999999999,
-      "tp_price": 46.52199999999999,
-      "grootte_usd": 61.58173397655079,
-      "geopend_op": "2026-12-17T02:30:47.707719+00:00"
-    },
-    {
       "coin": "FARTCOIN",
       "richting": "LONG",
       "bron_wallet": "trader_02",
@@ -80,16 +70,6 @@
       "tp_price": 0.082563,
       "grootte_usd": 60.979821771352945,
       "geopend_op": "2026-12-17T12:30:37.470956+00:00"
-    },
-    {
-      "coin": "ETH",
-      "richting": "SHORT",
-      "bron_wallet": "thank_you_jeff",
-      "instapprijs": 1466.35,
-      "stop_price": 1686.3024999999998,
-      "tp_price": 1026.445,
-      "grootte_usd": 61.03840482422249,
-      "geopend_op": "2026-12-17T16:01:12.155664+00:00"
     }
   ]
 }
