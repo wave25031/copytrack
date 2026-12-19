@@ -80,6 +80,16 @@
       "tp_price": 45.71594999999999,
       "grootte_usd": 61.346880716404904,
       "geopend_op": "2026-12-17T19:00:44.273758+00:00"
+    },
+    {
+      "coin": "ETH",
+      "richting": "SHORT",
+      "bron_wallet": "thank_you_jeff",
+      "instapprijs": 1557.25,
+      "stop_price": 1946.5625,
+      "tp_price": 1090.0749999999998,
+      "grootte_usd": 61.112978635793105,
+      "geopend_op": "2026-12-19T03:00:50.091381+00:00"
     }
   ]
 }
