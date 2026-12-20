@@ -50,6 +50,16 @@
       "tp_price": 1090.0749999999998,
       "grootte_usd": 60.72115817464044,
       "geopend_op": "2026-12-19T03:00:50.091381+00:00"
+    },
+    {
+      "coin": "ONDO",
+      "richting": "SHORT",
+      "bron_wallet": "trader_13",
+      "instapprijs": 0.21352,
+      "stop_price": 0.24554799999999996,
+      "tp_price": 0.14946399999999999,
+      "grootte_usd": 60.51094390623166,
+      "geopend_op": "2026-12-20T14:15:27.616082+00:00"
     }
   ]
 }
