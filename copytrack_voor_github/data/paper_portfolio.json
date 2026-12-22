@@ -60,6 +60,16 @@
       "tp_price": 0.19812000000000002,
       "grootte_usd": 60.80079261227593,
       "geopend_op": "2026-12-22T00:45:33.303963+00:00"
+    },
+    {
+      "coin": "ZEC",
+      "richting": "SHORT",
+      "bron_wallet": "trader_13",
+      "instapprijs": 700.34,
+      "stop_price": 805.391,
+      "tp_price": 490.238,
+      "grootte_usd": 60.80079261227593,
+      "geopend_op": "2026-12-22T20:30:58.300495+00:00"
     }
   ]
 }
