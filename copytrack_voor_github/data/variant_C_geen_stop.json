@@ -1,5 +1,5 @@
 {
-  "capital": 927.6220643675306,
+  "capital": 928.5238006877788,
   "open_trades": [
     {
       "coin": "AAVE",
@@ -70,16 +70,6 @@
       "tp_price": 490.238,
       "grootte_usd": 61.81022540635669,
       "geopend_op": "2026-12-22T20:30:58.300495+00:00"
-    },
-    {
-      "coin": "ETH",
-      "richting": "SHORT",
-      "bron_wallet": "thank_you_jeff",
-      "instapprijs": 1559.55,
-      "stop_price": null,
-      "tp_price": 1091.685,
-      "grootte_usd": 61.84147095783537,
-      "geopend_op": "2026-12-22T23:15:35.528778+00:00"
     }
   ]
 }
