@@ -1,9 +1,9 @@
 # Stop-varianten naast elkaar
 
-Bijgewerkt: 2026-12-23 07:15 UTC. Gestart: 2026-12-08 13:07 UTC met $910.03 saldo ($920.14 incl. open trades) en dezelfde open trades. Kosten: 0,10% per trade (vanaf 8 dec).
+Bijgewerkt: 2026-12-23 07:30 UTC. Gestart: 2026-12-08 13:07 UTC met $910.03 saldo ($920.14 incl. open trades) en dezelfde open trades. Kosten: 0,10% per trade (vanaf 8 dec).
 
 | Variant | Saldo | Incl. open trades | Sinds start | Gesloten | Winst | Stops | Open |
 |---|---|---|---|---|---|---|---|
-| A: stop 15% (gewone portfolio) | $903.30 | $911.57 | -8.57 | 23 | 14 | 3 | 6 |
-| B: stop 25% | $927.62 | $927.46 | +7.32 | 21 | 14 | 0 | 8 |
-| C: geen stop | $927.62 | $927.46 | +7.32 | 21 | 14 | 0 | 8 |
+| A: stop 15% (gewone portfolio) | $903.30 | $913.82 | -6.32 | 23 | 14 | 3 | 6 |
+| B: stop 25% | $927.62 | $929.43 | +9.29 | 21 | 14 | 0 | 8 |
+| C: geen stop | $927.62 | $929.43 | +9.29 | 21 | 14 | 0 | 8 |
