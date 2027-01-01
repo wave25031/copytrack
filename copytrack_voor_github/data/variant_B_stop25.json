@@ -1,5 +1,5 @@
 {
-  "capital": 897.7143923402498,
+  "capital": 905.2099779677396,
   "open_trades": [
     {
       "coin": "AAVE",
@@ -32,16 +32,6 @@
       "geopend_op": "2026-12-05T04:15:27.247990+00:00"
     },
     {
-      "coin": "FARTCOIN",
-      "richting": "LONG",
-      "bron_wallet": "trader_02",
-      "instapprijs": 0.06351,
-      "stop_price": 0.047632499999999994,
-      "tp_price": 0.082563,
-      "grootte_usd": 61.373719711091,
-      "geopend_op": "2026-12-17T12:30:37.470956+00:00"
-    },
-    {
       "coin": "ONDO",
       "richting": "LONG",
       "bron_wallet": "trader_13",
@@ -70,6 +60,16 @@
       "tp_price": 89.01945,
       "grootte_usd": 60.88191726114968,
       "geopend_op": "2026-12-28T16:15:39.806987+00:00"
+    },
+    {
+      "coin": "FARTCOIN",
+      "richting": "SHORT",
+      "bron_wallet": "trader_02",
+      "instapprijs": 0.07133,
+      "stop_price": 0.0891625,
+      "tp_price": 0.049931,
+      "grootte_usd": 60.34733186451597,
+      "geopend_op": "2027-01-01T19:15:25.297050+00:00"
     }
   ]
 }
