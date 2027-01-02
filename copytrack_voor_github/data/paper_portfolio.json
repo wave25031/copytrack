@@ -1,5 +1,5 @@
 {
-  "capital": 902.5935332759528,
+  "capital": 893.4126135914992,
   "open_trades": [
     {
       "coin": "AAVE",
@@ -20,16 +20,6 @@
       "tp_price": 73.27645000000001,
       "grootte_usd": 60.87267028824112,
       "geopend_op": "2026-12-04T23:00:47.962611+00:00"
-    },
-    {
-      "coin": "ONDO",
-      "richting": "LONG",
-      "bron_wallet": "trader_13",
-      "instapprijs": 0.1524,
-      "stop_price": 0.12954000000000002,
-      "tp_price": 0.19812000000000002,
-      "grootte_usd": 60.80079261227593,
-      "geopend_op": "2026-12-22T00:45:33.303963+00:00"
     },
     {
       "coin": "ETH",
